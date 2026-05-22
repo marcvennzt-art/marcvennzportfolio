@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Marc Vennz | Modern Portfolio</title>
+  <!-- Google Fonts & simple reset -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1>Marc Vennz<br>in motion & form</h1>
+        <p>Portfolio: Graphic design, quotes, and animation — crafted with curiosity & intention.</p>
+      </div>
+      <div class="hero-stamp">
+        <!-- <i class="fas fa-palette"></i> -->
+        <img src="images/marc_logo.png" width="400"  alt="Marc Vennz">
+        <!-- <p style="margin-top: 0.5rem; font-weight: 500;">✦ Marc Vennz Tumarao ✦</p> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- WORKS SECTION (Gallery) -->
+  <section id="works">
+    <div class="container">
+      <h2 class="section-title">My Works</h2>
+      <!-- Category Filter -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+        <button class="filter-btn" data-filter="quote">Quote Design</button>
+        <button class="filter-btn" data-filter="animation">Animation</button>
+      </div>
+      <div class="works-grid" id="worksGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="profile-img">
+          <img class="about-img" src="images/marc_profile.png" width="450"  alt="Marc Vennz">
+          <!-- <i class="fas fa-user-astronaut" style="font-size: 5rem;"></i> -->
+        </div>
+        <div class="about-text">
+          <p>
+            <strong>Background:</strong> 
+            2nd year college student passionate about graphic design, animation, and creating visuals that feel creative and meaningful.
+          </p>
+
+          <p style="margin-top: 0.75rem;">
+            <strong>Creative Goals:</strong> 
+            I enjoy turning ideas into designs that can connect with people and express emotion through visuals.
+          </p>
+
+          <p style="margin-top: 0.75rem;">
+            <strong>Vision:</strong> 
+            To keep improving my skills, explore different styles, and create designs that are both modern and expressive.
+          </p>
+
+          <div class="skills-badge" style="margin-top: 1.5rem;">
+            <span class="badge"><i class="fas fa-pen-fancy"></i> Graphic Design</span>
+            <span class="badge"><i class="fas fa-film"></i> Animation</span>
+            <span class="badge"><i class="fas fa-laptop-code"></i> Figma, PS, AE</span>
+          </div>
+        </div>
+      </div>
+      <!-- Skills row extra -->
+      <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; background: #f6f3ff; padding: 1.5rem; border-radius: 48px; color: black;">
+        <div style="flex:1; text-align:center"><i class="fas fa-bezier-curve"></i> <strong>Graphic Design</strong><br>Branding, posters</div>
+        <div style="flex:1; text-align:center"><i class="fas fa-play-circle"></i> <strong>Animation</strong><br>2D, motion graphics</div>
+        <div style="flex:1; text-align:center"><i class="fas fa-tools"></i> <strong>Tools</strong><br>Canva, AI, Adobe Aniamations</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-flex">
+        <div class="contact-info">
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> marcvennzt@gmail.com</p>
+          <p><i class="fab fa-facebook-f"></i> <strong>Facebook:</strong> Marc Tumarao</p>
+          <!-- <p style="margin: 1rem 0;"><i class="fab fa-linkedin"></i> <strong>LinkedIn:</strong> /in/ethereal-design</p>
+          <a href="#" class="download-btn" id="resumeBtn"><i class="fas fa-download"></i> Download PDF Resume</a> -->
+          <p style="margin-top: 1.2rem; font-size:0.85rem;">✨ Open for collaborations & commissions</p>
+        </div>
+        <div class="contact-form">
+          <h4>Send a message</h4>
+          <form id="simpleForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email address" required>
+            <textarea rows="3" placeholder="Your message..."></textarea>
+            <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Marc Vennz Works — design with motion & intention</footer>
+
+<!-- Modal structure for project details -->
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2 id="modalTitle">Project Title</h2>
+    <div id="modalPreview" class="modal-preview"></div>
+    <div id="modalDescription">
+      <p><strong>Description:</strong> <span id="descText"></span></p>
+      <p><strong>Purpose:</strong> <span id="purposeText"></span></p>
+      <p><strong>Tools used:</strong> <span id="toolsText"></span></p>
+    </div>
+    <div id="processBlock" class="process-steps"></div>
+    <a href="#" id="animationLink" target="_blank" class="btn-link"><i class="fab fa-google-drive"></i> Watch Animation (Google Drive)</a>
+  </div>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
